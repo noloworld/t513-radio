@@ -1,0 +1,21 @@
+{
+  "name": "t513-radio",
+  "version": "1.0.0",
+  "description": "Servidor de rádio para o T513",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node src/server.js"
+  },
+  "keywords": [
+    "radio",
+    "streaming",
+    "t513",
+    "habbo"
+  ],
+  "author": "T513",
+  "license": "MIT",
+  "engines": {
+    "node": ">=14.0.0"
+  }
+}
